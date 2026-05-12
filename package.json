@@ -1,0 +1,42 @@
+{
+  "name": "los-core-backend",
+  "version": "1.0.0",
+  "description": "Life Operating System (LOS) core backend - AI orchestration, memory, and automation layer",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node testConnection.js",
+    "agent": "node agents/runAgent.js"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "agent",
+    "supabase",
+    "n8n",
+    "life-os",
+    "orchestration",
+    "memory-system"
+  ],
+  "author": "LOS Project",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "axios": "^1.7.2",
+    "uuid": "^10.0.0",
+    "zod": "^3.23.8",
+    "openai": "^4.56.0",
+    "langchain": "^0.2.11"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}        
