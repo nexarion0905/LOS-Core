@@ -1,23 +1,19 @@
-# LOS — Life Operating System
+# LOS-Core
 
-AI-driven personal orchestration infrastructure.
+Life Operating System (LOS)
 
-## Vision
-A predictive, adaptive, autonomous cognitive operating system.
+An AI-driven persoral patterns
+- predicts burnout
+- dynaminal orchestration system that:
+- tracks behaviocally restructures schedules
+- manages intelligent workflows
+- builds adaptive productivity systems
 
-## Core Features
-- Behavioral intelligence
-- Dynamic scheduling
-- Burnout prediction
-- AI memory
-- Adaptive focus systems
-- Multi-agent orchestration
-
-## Stack
+Built with:
 - n8n
 - LangChain
 - CrewAI
 - Supabase
 - Qdrant
+- Ollama
 - Next.js
-- Docker

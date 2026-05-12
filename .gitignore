@@ -1,8 +1,7 @@
-node_modules
+node_modules/
 .env
-dist
-build
-.next
-logs
-*.log
-.vscode
+.next/
+dist/
+coverage/
+.vscode/
+.DS_Store
